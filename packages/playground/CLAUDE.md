@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Local Studio Standards
 
 Standards and conventions for building the local studio in `packages/playground`.

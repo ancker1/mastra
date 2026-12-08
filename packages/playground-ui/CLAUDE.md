@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Frontend Component Standards
 
 Standards and conventions for building components in `packages/playground-ui`.

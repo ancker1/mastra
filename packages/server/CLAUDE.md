@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # @mastra/server CLAUDE.md
 
 ## Auth & Route Protection Architecture
